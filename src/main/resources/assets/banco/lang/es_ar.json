@@ -1,0 +1,11 @@
+{
+  "block.banco.banco_militar": "Banco Militar",
+  "item.banco.moneda_cobre": "Moneda de cobre",
+  "item.banco.moneda_plata": "Moneda de plata",
+  "item.banco.moneda_oro": "Moneda de oro",
+  "itemGroup.banco": "Banco",
+  "container.banco.banco_militar": "Banco Militar",
+  "subtitulo.banco.depositar": "Monedas depositadas",
+  "subtitulo.banco.retirar": "Monedas retiradas",
+  "subtitulo.banco.error": "Operación rechazada"
+}

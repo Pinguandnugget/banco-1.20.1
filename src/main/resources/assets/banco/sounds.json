@@ -1,0 +1,5 @@
+{
+  "depositar": { "subtitle": "subtitulo.banco.depositar", "sounds": [ "banco:depositar" ] },
+  "retirar":   { "subtitle": "subtitulo.banco.retirar",   "sounds": [ "banco:retirar" ] },
+  "error":     { "subtitle": "subtitulo.banco.error",     "sounds": [ "banco:error" ] }
+}

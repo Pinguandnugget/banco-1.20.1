@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "banco:block/banco_militar" },
+    "facing=east":  { "model": "banco:block/banco_militar", "y": 90 },
+    "facing=south": { "model": "banco:block/banco_militar", "y": 180 },
+    "facing=west":  { "model": "banco:block/banco_militar", "y": 270 }
+  }
+}

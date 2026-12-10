@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="banco"
+version="1.0.0"
+displayName="Banco"
+authors="ZXK Studio"
+description='''
+Banco militar: deposita y retira monedas de cobre, plata y oro.
+100 cobre = 1 plata, 100 plata = 1 oro. Saldo global por jugador.
+'''
+
+[[dependencies.banco]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.banco]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
