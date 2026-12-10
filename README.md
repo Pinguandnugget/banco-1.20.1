@@ -12,6 +12,11 @@ Banco Militar para Minecraft Forge 1.20.1, de ZXK Studio.
 - **Sonidos propios:** `banco:depositar`, `banco:retirar` y `banco:error`.
 - Todos los textos están en español (también si el juego está en inglés).
 
+## Cómo se consiguen las monedas
+- **Matar cualquier entidad:** 60% de probabilidad de soltar de 3 a 5 monedas de cobre. Tiene que matarla un jugador (con flechas también cuenta). No cuentan jugadores ni soportes de armadura.
+- **Picar cualquier mineral** (tag `forge:ores`, también de otros mods): 40% de probabilidad de soltar de 3 a 10 monedas de cobre. No da nada en creativo, con Toque de seda ni con una herramienta que no sirve para ese mineral.
+- Todo se ajusta en `<mundo>/serverconfig/banco-server.toml` (probabilidad, mínimo y máximo), sin recompilar.
+
 ## Comandos de admin (op 2)
 ```
 /banco ver <jugador>
